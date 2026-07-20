@@ -159,6 +159,12 @@ For more help go here
 [Palworld Modding Community Discord](https://discord.gg/qHTZNcvYsv)
 
 
+
+
+# See Also
+
+- [Palworld Guides](https://palworldguides.xyz/) — Palworld tier lists, base builds, Pal breeding chains, and boss strategies.
+
 # Credits
 [LocalCC - Palworld Modding Kit](https://github.com/localcc)
 
